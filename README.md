@@ -1,4 +1,12 @@
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="Berkay Emre Acar Banner" src="./assets/banner-light.svg" width="100%">
+  </picture>
+</p>
+
 <h1 align="center">Berkay Emre Acar</h1>
 
 <p align="center">
@@ -6,19 +14,13 @@
 </p>
 
 <p align="center">
-  Istanbul Gelisim University, Türkiye
-</p>
-
-<p align="center">
-  <a href="https://berkayeacar.org">Personal Website</a>
-  &nbsp;·&nbsp;
+  <a href="https://berkayeacar.org">Website</a>
+  ·
   <a href="https://scholar.berkayeacar.org">Academic Search</a>
-  &nbsp;·&nbsp;
+  ·
   <a href="https://orcid.org/0009-0006-3704-501X">ORCID</a>
-  &nbsp;·&nbsp;
+  ·
   <a href="https://www.linkedin.com/in/berkay-emre-acar-a790a3374/">LinkedIn</a>
-</p>
-
 ---
 
 ## About
