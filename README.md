@@ -54,20 +54,6 @@ Main directions include:
 
 ---
 
-## Platforms
-
-
-<p align="center">
-  <a href="https://berkayeacar.org"><img src="https://api.iconify.design/mdi/web.svg?color=%23c9d1d9" width="40" height="40" alt="Website"/></a>&nbsp;&nbsp;
-  <a href="https://scholar.berkayeacar.org"><img src="https://readmecodegen.vercel.app/api/social-icon?name=search&size=40&bg=%2330363d&shape=circle&theme=dark" alt="Scholar"/></a>&nbsp;&nbsp;
-  <a href="https://orcid.org/0009-0006-3704-501X"><img src="https://api.iconify.design/academicons/orcid.svg?color=%23a6ce39&width=40&height=40" alt="ORCID"/></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/berkay-emre-acar-a790a3374/"><img src="https://readmecodegen.vercel.app/api/social-icon?name=linkedin&size=40&bg=%2330363d&shape=circle&theme=dark" alt="LinkedIn"/></a>&nbsp;&nbsp;
-  <a href="mailto:berkay.acar@ogr.gelisim.edu.tr"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="40" height="40" alt="Gmail"/></a>
-</p>
-
-
----
-
 ## Projects
 
 ### Open Academic Search
@@ -114,11 +100,15 @@ Department of Civil Engineering
 Istanbul Gelisim University  
 Istanbul, Türkiye
 
-- **Website:** [berkayeacar.org](https://berkayeacar.org)
-- **Scholar:** [scholar.berkayeacar.org](https://scholar.berkayeacar.org)
-- **ORCID:** [0009-0006-3704-501X](https://orcid.org/0009-0006-3704-501X)
-- **Email:** berkay.acar@ogr.gelisim.edu.tr
-- **GitHub:** [berkayeacarr](https://github.com/berkayeacarr)
+
+<p align="center">
+  <a href="https://berkayeacar.org"><img src="https://api.iconify.design/mdi/web.svg?color=%23c9d1d9" width="40" height="40" alt="Website"/></a>&nbsp;&nbsp;
+  <a href="https://scholar.berkayeacar.org"><img src="https://readmecodegen.vercel.app/api/social-icon?name=search&size=40&bg=%2330363d&shape=circle&theme=dark" alt="Scholar"/></a>&nbsp;&nbsp;
+  <a href="https://orcid.org/0009-0006-3704-501X"><img src="https://api.iconify.design/academicons/orcid.svg?color=%23a6ce39&width=40&height=40" alt="ORCID"/></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/berkay-emre-acar-a790a3374/"><img src="https://readmecodegen.vercel.app/api/social-icon?name=linkedin&size=40&bg=%2330363d&shape=circle&theme=dark" alt="LinkedIn"/></a>&nbsp;&nbsp;
+  <a href="mailto:berkay.acar@ogr.gelisim.edu.tr"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="40" height="40" alt="Gmail"/></a>
+</p>
+
 
 ---
 
