@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-dark.svg" alt="Berkay Emre Acar Banner" width="100%">
+  <img src="./assets/banner-dark.svg" alt="Berkay Emre Acar — Academic Profile" width="100%">
 </p>
 
 <h1 align="center">Berkay Emre Acar</h1>
