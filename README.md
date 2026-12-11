@@ -7,21 +7,7 @@
   </picture>
 </p>
 
-<h1 align="center">Berkay Emre Acar</h1>
 
-<p align="center">
-  Civil Engineering · Computational Mechanics · Scientific Computing
-</p>
-
-<p align="center">
-  <a href="https://berkayeacar.org">Website</a>
-  ·
-  <a href="https://scholar.berkayeacar.org">Academic Search</a>
-  ·
-  <a href="https://orcid.org/0009-0006-3704-501X">ORCID</a>
-  ·
-  <a href="https://www.linkedin.com/in/berkay-emre-acar-a790a3374/">LinkedIn</a>
----
 
 ## About
 
