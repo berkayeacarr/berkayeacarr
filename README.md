@@ -112,10 +112,7 @@ Istanbul, Türkiye
 
 ---
 
-<p align="center">
-  <i>Hayatta en hakiki mürşit ilimdir.</i>
-</p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=berkayeacarr&color=555555&style=flat-square&label=Profile+Views" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=berkayeacarr&color=red&style=flat-square&label=Profile+Views" alt="Profile views"/>
 </p>
