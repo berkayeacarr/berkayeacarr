@@ -3,27 +3,15 @@
 </p>
 
 
+
 <p align="center">
-  <a href="https://berkayeacar.org">
-    <img src="https://readmecodegen.vercel.app/api/social-icon?name=globe&size=40&bg=%2330363d&shape=circle&theme=dark" alt="Website"/>
-  </a>
-  &nbsp;
-  <a href="https://scholar.berkayeacar.org">
-    <img src="https://readmecodegen.vercel.app/api/social-icon?name=search&size=40&bg=%2330363d&shape=circle&theme=dark" alt="Scholar"/>
-  </a>
-  &nbsp;
-  <a href="https://orcid.org/0009-0006-3704-501X">
-    <img src="https://api.iconify.design/academicons/orcid.svg?color=%23a6ce39&width=40&height=40" alt="ORCID"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/berkay-emre-acar-a790a3374/">
-    <img src="https://readmecodegen.vercel.app/api/social-icon?name=linkedin&size=40&bg=%2330363d&shape=circle&theme=dark" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:berkay.acar@ogr.gelisim.edu.tr">
-    <img src="https://readmecodegen.vercel.app/api/social-icon?name=mail&size=40&bg=%2330363d&shape=circle&theme=dark" alt="Email"/>
-  </a>
+  <a href="https://berkayeacar.org"><img src="https://api.iconify.design/mdi/web.svg?color=%23c9d1d9" width="40" height="40" alt="Website"/></a>&nbsp;&nbsp;
+  <a href="https://scholar.berkayeacar.org"><img src="https://readmecodegen.vercel.app/api/social-icon?name=search&size=40&bg=%2330363d&shape=circle&theme=dark" alt="Scholar"/></a>&nbsp;&nbsp;
+  <a href="https://orcid.org/0009-0006-3704-501X"><img src="https://api.iconify.design/academicons/orcid.svg?color=%23a6ce39&width=40&height=40" alt="ORCID"/></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/berkay-emre-acar-a790a3374/"><img src="https://readmecodegen.vercel.app/api/social-icon?name=linkedin&size=40&bg=%2330363d&shape=circle&theme=dark" alt="LinkedIn"/></a>&nbsp;&nbsp;
+  <a href="mailto:berkay.acar@ogr.gelisim.edu.tr"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="40" height="40" alt="Gmail"/></a>
 </p>
+
 
 ---
 
@@ -69,28 +57,14 @@ Main directions include:
 ## Platforms
 
 
-
 <p align="center">
-  <a href="https://berkayeacar.org">
-    <img src="https://readmecodegen.vercel.app/api/social-icon?name=globe&size=40&bg=%2330363d&shape=circle&theme=dark" alt="Website"/>
-  </a>
-  &nbsp;
-  <a href="https://scholar.berkayeacar.org">
-    <img src="https://readmecodegen.vercel.app/api/social-icon?name=search&size=40&bg=%2330363d&shape=circle&theme=dark" alt="Scholar"/>
-  </a>
-  &nbsp;
-  <a href="https://orcid.org/0009-0006-3704-501X">
-    <img src="https://api.iconify.design/academicons/orcid.svg?color=%23a6ce39&width=40&height=40" alt="ORCID"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/berkay-emre-acar-a790a3374/">
-    <img src="https://readmecodegen.vercel.app/api/social-icon?name=linkedin&size=40&bg=%2330363d&shape=circle&theme=dark" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:berkay.acar@ogr.gelisim.edu.tr">
-    <img src="https://readmecodegen.vercel.app/api/social-icon?name=mail&size=40&bg=%2330363d&shape=circle&theme=dark" alt="Email"/>
-  </a>
+  <a href="https://berkayeacar.org"><img src="https://api.iconify.design/mdi/web.svg?color=%23c9d1d9" width="40" height="40" alt="Website"/></a>&nbsp;&nbsp;
+  <a href="https://scholar.berkayeacar.org"><img src="https://readmecodegen.vercel.app/api/social-icon?name=search&size=40&bg=%2330363d&shape=circle&theme=dark" alt="Scholar"/></a>&nbsp;&nbsp;
+  <a href="https://orcid.org/0009-0006-3704-501X"><img src="https://api.iconify.design/academicons/orcid.svg?color=%23a6ce39&width=40&height=40" alt="ORCID"/></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/berkay-emre-acar-a790a3374/"><img src="https://readmecodegen.vercel.app/api/social-icon?name=linkedin&size=40&bg=%2330363d&shape=circle&theme=dark" alt="LinkedIn"/></a>&nbsp;&nbsp;
+  <a href="mailto:berkay.acar@ogr.gelisim.edu.tr"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="40" height="40" alt="Gmail"/></a>
 </p>
+
 
 ---
 
