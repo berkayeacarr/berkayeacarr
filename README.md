@@ -55,11 +55,24 @@ Main directions include:
 
 ## Platforms
 
-| Platform | Description |
-| :--- | :--- |
-| [berkayeacar.org](https://berkayeacar.org) | Personal academic website and research presentation |
-| [scholar.berkayeacar.org](https://scholar.berkayeacar.org) | Open-source scholarly literature search platform |
-| ORCID | [0009-0006-3704-501X](https://orcid.org/0009-0006-3704-501X) |
+
+<p align="center">
+  <a href="https://berkayeacar.org">
+    <img src="./assets/badge-website.svg" alt="Website"/>
+  </a>
+  <a href="https://scholar.berkayeacar.org">
+    <img src="./assets/badge-scholar.svg" alt="Scholar"/>
+  </a>
+  <a href="https://orcid.org/0009-0006-3704-501X">
+    <img src="./assets/badge-orcid.svg" alt="ORCID"/>
+  </a>
+  <a href="https://www.linkedin.com/in/berkay-emre-acar-a790a3374/">
+    <img src="./assets/badge-linkedin.svg" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:berkay.acar@ogr.gelisim.edu.tr">
+    <img src="./assets/badge-email.svg" alt="Email"/>
+  </a>
+</p>
 
 ---
 
