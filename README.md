@@ -1,31 +1,41 @@
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="Berkay Emre Acar Banner" src="./assets/banner-light.svg" width="100%">
-  </picture>
+  <img src="./assets/banner-dark.svg" alt="Berkay Emre Acar Banner" width="100%">
 </p>
 
+<h1 align="center">Berkay Emre Acar</h1>
 
+<p align="center">
+  Civil Engineering · Computational Mechanics · Scientific Computing
+</p>
+
+<p align="center">
+  <a href="https://berkayeacar.org">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://scholar.berkayeacar.org">Scholar</a>
+  &nbsp;·&nbsp;
+  <a href="https://orcid.org/0009-0006-3704-501X">ORCID</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/berkay-emre-acar-a790a3374/">LinkedIn</a>
+</p>
+
+---
 
 ## About
 
 Civil Engineering undergraduate at Istanbul Gelisim University, Türkiye.
 
-My academic interests lie at the intersection of applied mathematics, continuum mechanics, computational physics, and scientific software development.
+My work lies at the intersection of applied mathematics, continuum mechanics, computational physics, and scientific software development. I am especially interested in the mathematical structure of engineering models, their physical limitations, and the development of computational tools for scientific analysis.
 
-I am particularly interested in the mathematical foundations of mechanical models, their physical limitations, and the development of numerical methods for engineering problems.
+---
 
 ## Research Interests
 
-- Applied mathematics and continuum mechanics
 - Reduced-order elastodynamics
-- Elastic wave propagation and dispersion relations
+- Elastic flexural waves and dispersion relations
 - Spectral realizability and energy transport
 - Structural dynamics and modal analysis
 - Finite element methods
-- High-performance scientific computing
+- Scientific computing and HPC
 
 ---
 
@@ -33,96 +43,83 @@ I am particularly interested in the mathematical foundations of mechanical model
 
 ### Fundamental Limits of Local Beam Models for Elastic Flexural Waves
 
-*Spectral Realizability, Energy Transport and Modal Fidelity*
+**Spectral Realizability, Energy Transport and Modal Fidelity**
 
-An ongoing theoretical and computational investigation into the fundamental limitations of local reduced-order beam models in elastodynamics.
+An ongoing theoretical and computational investigation into the limitations of local reduced-order beam models in elastodynamics.
 
-Research areas include:
+Main directions include:
 
-- Mathematical constraints on spectral realizability
-- Characteristic wave speeds and energy transport
+- spectral constraints in local continuum models
+- characteristic wave speeds
+- energy transport and modal participation
 - Rayleigh–Lamb wave theory
-- Modal fidelity and load-dependent response
-- Analytical and numerical model comparison
+- analytical and numerical model comparison
 
-**Research status:** Unpublished manuscript — pre-submission stage.
-
-Selected research materials are available through my personal academic website upon authorized access.
+**Status:** Unpublished manuscript · Pre-submission stage
 
 ---
 
-## Research Platforms
+## Platforms
 
 | Platform | Description |
 | :--- | :--- |
-| [Personal Academic Website](https://berkayeacar.org) | Academic profile, research notes and scientific demonstrations |
-| [Open Academic Search](https://scholar.berkayeacar.org) | OpenAlex-based scholarly literature search engine |
-| Interactive Analysis | Spectral realizability and mechanical compliance |
-| Mathematical Notes | Mathematical derivations and analytical explanations |
-| Wave Mechanics Laboratory | Interactive experiments in elastic wave mechanics |
+| [berkayeacar.org](https://berkayeacar.org) | Personal academic website and research presentation |
+| [scholar.berkayeacar.org](https://scholar.berkayeacar.org) | Open-source scholarly literature search platform |
+| ORCID | [0009-0006-3704-501X](https://orcid.org/0009-0006-3704-501X) |
 
 ---
 
-## Scientific Software & Engineering Projects
+## Projects
 
 ### Open Academic Search
+A multilingual scholarly search platform built on OpenAlex.
 
-An independent, multilingual scholarly literature search platform powered by OpenAlex.
-
-- Advanced Boolean search expressions
-- Publication and citation filters
-- Open-access literature discovery
+- Boolean search support
+- publication and citation filters
+- open-access literature discovery
 - English, Turkish and German interfaces
 
-**Website:** [scholar.berkayeacar.org](https://scholar.berkayeacar.org)
-
-### InfraOS
-
-An engineering-oriented Linux distribution project focused on scientific computing, numerical analysis and simulation environments.
-
 ### FEM Beam Solver
-
 A numerical structural analysis solver based on the Euler–Bernoulli beam formulation.
 
-- Finite element discretization
-- Distributed and concentrated loads
-- Structural displacement analysis
-- Numerical post-processing
+- finite element discretization
+- distributed and concentrated loads
+- displacement analysis
+- numerical post-processing
+
+### InfraOS
+An engineering-oriented Linux distribution project focused on scientific computing and simulation workflows.
 
 ### HPC Simulation Toolkit
-
-An ongoing exploration of high-performance numerical computation, parallel processing and large-scale engineering simulations.
+An ongoing project in high-performance numerical computation and large-scale engineering simulation systems.
 
 ---
 
 ## Technical Background
 
-| Field | Technologies & Methods |
+| Field | Tools / Methods |
 | :--- | :--- |
 | Programming | C, C++, Python |
-| Applied Mathematics | Linear Algebra, Differential Equations, Spectral Methods |
-| Numerical Methods | FEM, Numerical Linear Algebra |
-| Mechanics | Structural Mechanics, Elastodynamics |
-| Scientific Computing | Numerical Simulation, HPC |
+| Numerical Methods | FEM, numerical linear algebra |
+| Mechanics | structural mechanics, elastodynamics |
+| Scientific Computing | simulation systems, HPC |
 | Infrastructure | Linux, Git, Cloudflare |
-| Scientific Documentation | LaTeX, Markdown |
+| Documentation | LaTeX, Markdown |
 
 ---
 
-## Academic Identity & Contact
+## Contact
 
-**Berkay Emre Acar**
-
+**Berkay Emre Acar**  
 Department of Civil Engineering  
 Istanbul Gelisim University  
 Istanbul, Türkiye
 
 - **Website:** [berkayeacar.org](https://berkayeacar.org)
-- **Academic Search:** [scholar.berkayeacar.org](https://scholar.berkayeacar.org)
+- **Scholar:** [scholar.berkayeacar.org](https://scholar.berkayeacar.org)
 - **ORCID:** [0009-0006-3704-501X](https://orcid.org/0009-0006-3704-501X)
 - **Email:** berkay.acar@ogr.gelisim.edu.tr
 - **GitHub:** [berkayeacarr](https://github.com/berkayeacarr)
-- **LinkedIn:** [Berkay Emre Acar](https://www.linkedin.com/in/berkay-emre-acar-a790a3374/)
 
 ---
 
