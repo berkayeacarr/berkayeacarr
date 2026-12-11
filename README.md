@@ -1,11 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-dark.svg" alt="Berkay Emre Acar — Academic Profile" width="100%">
-</p>
-
-<h1 align="center">Berkay Emre Acar</h1>
-
-<p align="center">
-  Civil Engineering · Computational Mechanics · Scientific Computing
+  <img src="./assets/academic-banner-v2.svg" alt="Berkay Emre Acar — Academic Profile" width="100%">
 </p>
 
 <p align="center">
